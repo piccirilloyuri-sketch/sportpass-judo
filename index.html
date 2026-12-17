@@ -34,7 +34,11 @@
             </svg>
           </button>
           <span id="headerRoleBadge" class="role-pill">Ospite</span>
-          <button type="button" id="themeToggleBtn" class="theme-btn" title="Tema scuro/chiaro" aria-label="Cambia tema chiaro o scuro">🌙</button>
+          <button type="button" id="themeToggleBtn" class="theme-btn" title="Tema scuro/chiaro" aria-label="Cambia tema chiaro o scuro">
+            <svg class="theme-btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
         </div>
       </div>
       <div id="globalMsg" class="global-msg hidden" role="status" aria-live="polite"></div>
@@ -51,18 +55,18 @@
           <span class="hero-kicker">Judo · Gare, Stage ed Eventi</span>
           <h1>SportPass</h1>
           <p class="hero-sport-sub">Portfolio Sportivo · Zero Moduli Ripetuti, Zero Email</p>
-          <p class="lead">Compili i dati una sola volta: atleti pronti a ogni evento, tecnici senza fogli rifatti a mano e organizzatori con Excel già ordinati senza email.</p>
+          <p class="lead">Il passaporto digitale per il Judo. Iscrizioni, accrediti e controllo peso in un tap.</p>
           <div class="hero-highlights" aria-label="Vantaggi principali">
-            <span class="hero-pill">✓ 1 sola compilazione</span>
-            <span class="hero-pill">✓ Zero email</span>
-            <span class="hero-pill">✓ Excel pronti</span>
+            <span class="hero-pill">Passaporto QR</span>
+            <span class="hero-pill">Check-in Istantaneo</span>
+            <span class="hero-pill">Zero Fogli</span>
           </div>
         </div>
 
         <div class="landing-section-label">Scegli il tuo ruolo per iniziare</div>
 
         <div class="role-choices-stack">
-          <button type="button" class="role-choice-btn primary-role" data-role="atleta">
+          <button type="button" class="role-choice-btn" data-role="atleta">
             <span class="role-ico" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M7.5 3h9l-2.5 5.5h-4L7.5 3z"/>
@@ -76,7 +80,7 @@
                 <span class="role-choice-title">Sono un Atleta</span>
                 <span class="role-choice-tag">Passaporto QR</span>
               </span>
-              <span class="role-choice-desc">Tutti i tuoi dati sempre pronti: ti iscrivi a qualsiasi evento senza ricompilare mai più.</span>
+              <span class="role-choice-desc">I dati sempre pronti per gare e stage. Mostri il QR al peso e all'accredito.</span>
             </span>
             <span class="role-choice-arrow" aria-hidden="true">›</span>
           </button>
@@ -93,9 +97,9 @@
             <span class="role-choice-body">
               <span class="role-choice-head">
                 <span class="role-choice-title">Sono un Tecnico</span>
-                <span class="role-choice-tag">Squadra &amp; Export</span>
+                <span class="role-choice-tag">Gestione Squadra</span>
               </span>
-              <span class="role-choice-desc">Ricevi i dati già compilati dagli atleti, controlli e convochi la squadra ed esporti l'Excel senza email.</span>
+              <span class="role-choice-desc">Stato accrediti e peso della squadra in tempo reale. Esporti la lista in un tap.</span>
             </span>
             <span class="role-choice-arrow" aria-hidden="true">›</span>
           </button>
@@ -115,11 +119,13 @@
                 <span class="role-choice-title">Organizzo un Evento</span>
                 <span class="role-choice-tag">Gare &amp; Stage</span>
               </span>
-              <span class="role-choice-desc">Ricevi iscritti già puliti in automatico e scarichi l'Excel nell'ordine del tuo gestionale: zero email, zero grattacapi.</span>
+              <span class="role-choice-desc">Check-in rapido con scanner QR ed elenchi Excel già ordinati e puliti.</span>
             </span>
             <span class="role-choice-arrow" aria-hidden="true">›</span>
           </button>
         </div>
+
+        <p class="landing-trust-line">Dati sincronizzati · Accesso rapido da smartphone</p>
 
         <div class="landing-links-row">
           <button type="button" class="link-subtle landing-quick-btn" id="btnGoNuovaSoc"><svg class="btn-minimal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V9"/><path d="M19 21V9"/><path d="M9 21v-6h6v6"/><path d="M2 9l10-6 10 6"/></svg><span>Registra Nuova Società</span></button>

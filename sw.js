@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'sportpass-judo-v6';
+﻿const CACHE_NAME = 'sportpass-judo-v7';
 
 const STATIC_ASSETS = [
   './',

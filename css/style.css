@@ -166,21 +166,26 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 32px;
+  width: 32px;
   height: 32px;
-  padding: 0 8px;
+  padding: 0;
   border-radius: 999px;
   border: 1px solid var(--ios-sep);
   background: var(--ios-card);
   color: var(--ios-text);
-  font-size: 12px;
-  font-weight: 700;
   cursor: pointer;
+  flex-shrink: 0;
   transition: transform 0.12s ease, background-color 0.15s ease;
 }
 
 .theme-btn:active {
   transform: scale(0.95);
+}
+
+.theme-btn-ico {
+  width: 15px;
+  height: 15px;
+  display: block;
 }
 
 .header-security-btn {
@@ -404,40 +409,13 @@ body {
   transform: scale(0.98);
 }
 
-.role-choice-btn.primary-role {
-  background: linear-gradient(135deg, #0A84FF 0%, #0066D6 100%);
-  border-color: #0A84FF;
-  color: #FFFFFF;
-  box-shadow: 0 8px 20px rgba(10, 132, 255, 0.28);
-}
-
-.role-choice-btn.primary-role:hover {
-  border-color: #3898FF;
-  box-shadow: 0 10px 24px rgba(10, 132, 255, 0.34);
-}
-
-.role-choice-btn.primary-role .role-ico {
-  background: rgba(255, 255, 255, 0.2);
-  color: #FFFFFF;
-}
-
-.role-choice-btn.primary-role .role-choice-tag {
-  background: rgba(255, 255, 255, 0.2);
-  color: #FFFFFF;
-  border-color: rgba(255, 255, 255, 0.25);
-}
-
-.role-choice-btn.primary-role .role-choice-desc,
-.role-choice-btn.primary-role .role-choice-arrow {
-  color: rgba(255, 255, 255, 0.92);
-}
-
 .role-ico {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(10, 132, 255, 0.1);
-  color: var(--ios-blue);
+  background: var(--ios-bg);
+  color: var(--ios-text);
+  border: 1px solid var(--ios-sep);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -496,6 +474,15 @@ body {
   font-weight: 700;
   color: var(--ios-sub);
   flex-shrink: 0;
+}
+
+.landing-trust-line {
+  margin: 2px 0 0;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ios-sub);
+  letter-spacing: 0.01em;
 }
 
 .landing-links-row {
@@ -2448,6 +2435,15 @@ body {
   transform: translate(-50%, calc(100% + 16px));
   opacity: 0;
   pointer-events: none;
+}
+
+body:has(#sec-atleta:not(.hidden) #atlLandingView:not(.hidden)) .bottom-nav,
+body:has(#sec-atleta:not(.hidden) #atlLandingView:not(.hidden)) .bottom-nav-reveal-btn {
+  display: none !important;
+}
+
+body:has(#sec-atleta:not(.hidden) #atlLandingView:not(.hidden)) .phone-shell {
+  padding-bottom: 28px;
 }
 
 .bottom-nav-reveal-btn {
